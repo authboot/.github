@@ -2,19 +2,46 @@ English | [简体中文](./README-zh.md)
 
 # Hi there 👋
 
-🧑‍💻 **A short introduction** — AuthBoot is a cross-platform development starter kit built for independent developers, indie hackers, and small teams. We provide reusable foundations for authentication, user management, and application development, helping developers skip repetitive setup and focus on building products.
+🧑‍💻 **About AuthBoot**
 
-🚀 **Our Mission** — Make building products simpler. Spend less time on infrastructure, more time on ideas.
+AuthBoot is a cross-platform development starter kit designed for independent developers, indie hackers, and small teams.
 
-📚 **Useful Resources** — [Website](https://authboot.com), [GitHub](https://github.com/authboot)
+It provides reusable foundations for authentication, user management, backend infrastructure, and cross-platform application development — so you can skip repetitive setup and focus on building great products.
 
-🧰 **What We're Building** — Authentication & User Management, Backend Foundations, Cross-Platform Development, and Developer Tools.
+🚀 **Our Mission**
 
-🌱 **Our Philosophy** — Less Setup. More Building.
+Make product development simpler and more efficient. Less time on boilerplate, more time bringing ideas to life.
 
-🤝 **Who It's For** — Independent developers, AI builders, indie hackers, and teams embracing Vibe Coding.
+🧰 **What We're Building**
+
+- **Authentication & User Management** — Ready-to-use authentication and user management solutions.
+- **Backend Foundations** — Reusable backend infrastructure and essential building blocks.
+- **Cross-Platform Development** — Build and manage applications across multiple platforms.
+- **Developer Tools** — Tools and integrations that streamline everyday development.
+
+🌱 **Our Philosophy**
+
+Less Setup. More Building.
+
+🤝 **Who It's For**
+
+Independent developers, indie hackers, AI builders, and teams embracing AI-assisted development and Vibe Coding.
+
+📚 **Explore AuthBoot**
+
+- 🌐 [Official Website](https://authboot.com)
+- 💻 [GitHub Organization](https://github.com/authboot)
+- 🖥️ [Admin Console Demo](https://console.authboot.com/)
+
+🔑 **Demo Account**
+
+Explore the admin console using the following demo credentials:
+
+- **Email:** `test@test.com`
+- **Password:** `Test2026`
 
 ---
 
-<p align="center"><b>Built for builders. Made for Vibe Coding.</b></p>
-
+<p align="center">
+  <b>Built for builders. Made for Vibe Coding.</b>
+</p>
